@@ -61,6 +61,7 @@ Welcome to contribute to this repository! :clap:
 - HDOCK
 - CLUSPRO
 - PATCHDOCK
+- [posecheck-fast](https://github.com/LigandPro/posecheck-fast) - High-throughput docking pose validation toolkit with symmetry-corrected RMSD and lightweight PoseBusters-style clash filters.
 
 <!-- [[Paper]()][[Code]()] -->
 
