@@ -55,12 +55,14 @@ Welcome to contribute to this repository! :clap:
 - PDBBind
 - Structural Antibody Database (SAbDab)
 - Database of Interacting Protein Structures (DIPS)
+- [Bento](https://github.com/LigandPro/Bento) - UV-first benchmark for protein-ligand docking with reproducible annotation, pocket similarity, and HPC workflows.
 
 ## Software for Docking
 - ATTRACT 
 - HDOCK
 - CLUSPRO
 - PATCHDOCK
+- [posecheck-fast](https://github.com/LigandPro/posecheck-fast) - High-throughput docking pose validation toolkit with symmetry-corrected RMSD and lightweight PoseBusters-style clash filters.
 
 <!-- [[Paper]()][[Code]()] -->
 
@@ -69,6 +71,7 @@ Welcome to contribute to this repository! :clap:
 - [ ] Zhang, Yangtian, et al. "E3Bind: An End-to-End Equivariant Network for Protein-Ligand Docking." arXiv preprint arXiv:2210.06069 (2022). [[Paper](https://arxiv.org/abs/2210.06069)]
 - [ ] Lu, Wei, et al. "TANKBind: Trigonometry-Aware Neural NetworKs for Drug-Protein Binding Structure Prediction." Advances in Neural Information Processing Systems. 2022.[[Paper](https://openreview.net/forum?id=MSBDFwGYwwt)][[Code](https://github.com/luwei0917/TankBind)]
 - [ ] Stärk, Hannes, et al. "Equibind: Geometric deep learning for drug binding structure prediction." International Conference on Machine Learning. PMLR, 2022. [[Paper](https://proceedings.mlr.press/v162/stark22b.html)][[Code](https://github.com/HannesStark/EquiBind)]
+- [ ] [Matcha](https://github.com/LigandPro/Matcha): Multi-stage Riemannian flow matching for physically valid molecular docking with GNINA scoring and PoseBusters filtering. [[Code](https://github.com/LigandPro/Matcha)]
 
 ## Protein-Protein Docking
 - [ ] Ganea, Octavian-Eugen, et al. "Independent se (3)-equivariant models for end-to-end rigid protein docking." International Conference on Learning Representations (2022). [[Paper](https://openreview.net/forum?id=GQjaI9mLet)][[Code](https://github.com/octavian-ganea/equidock_public)]
