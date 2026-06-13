@@ -55,6 +55,7 @@ Welcome to contribute to this repository! :clap:
 - PDBBind
 - Structural Antibody Database (SAbDab)
 - Database of Interacting Protein Structures (DIPS)
+- [Bento](https://github.com/LigandPro/Bento) - UV-first benchmark for protein-ligand docking with reproducible annotation, pocket similarity, and HPC workflows.
 
 ## Software for Docking
 - ATTRACT 
